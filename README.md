@@ -72,3 +72,9 @@ Running the demo creates:
 ### 1) Install dependencies
 ```bash
 pip install -r requirements.txt
+```
+---
+
+### 2) Quick run (no notebook)
+python run.py --input data/sample_input.csv
+
