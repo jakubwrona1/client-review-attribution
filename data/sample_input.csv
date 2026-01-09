@@ -1,0 +1,4 @@
+group,w_port,r_port,w_bench,r_bench
+Equity,0.60,0.060,0.50,0.045
+Bonds,0.30,0.020,0.40,0.018
+Cash,0.10,0.005,0.10,0.005
